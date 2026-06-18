@@ -1,0 +1,14 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.csv
+*.db
+*.zip
+*.log
+data/
+output/
+ref/
+Lab3/
+Lab4/
+lab5/
+Lab6/
